@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     'rest_framework',
     'django_filters',
     'rest_framework_simplejwt',  # For JWT Bonus
+    'drf_yasg',
 
     # Local apps
     'core',
